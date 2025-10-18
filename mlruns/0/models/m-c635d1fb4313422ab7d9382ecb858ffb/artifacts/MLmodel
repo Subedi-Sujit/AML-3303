@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/DELL/OneDrive%20-%20Lambton%20College/Desktop/Third%20Semester/Software%20tools/Week%207/mlruns/0/models/m-c635d1fb4313422ab7d9382ecb858ffb/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.5.0
+model_id: m-c635d1fb4313422ab7d9382ecb858ffb
+model_size_bytes: 79034
+model_uuid: m-c635d1fb4313422ab7d9382ecb858ffb
+prompts: null
+run_id: bcac3d8581214888b642b498a25d394a
+utc_time_created: '2025-10-18 01:10:15.194838'

@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/DELL/OneDrive%20-%20Lambton%20College/Desktop/Third%20Semester/Software%20tools/Week%207/mlruns/0/models/m-c635d1fb4313422ab7d9382ecb858ffb/artifacts
+creation_timestamp: 1760749815108
+experiment_id: '0'
+last_updated_timestamp: 1760749822568
+model_id: m-c635d1fb4313422ab7d9382ecb858ffb
+model_type: null
+name: model
+source_run_id: bcac3d8581214888b642b498a25d394a
+status: 2
+status_message: null
